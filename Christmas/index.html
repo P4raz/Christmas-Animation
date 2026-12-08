@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071323">
+
+    <title>Christmas 2026 | A Magical Christmas Experience</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script defer src="js/effects.js"></script>
+    <script defer src="js/animation.js"></script>
+    <script defer src="js/script.js"></script>
+</head>
+
+<body>
+
+<div id="app">
+
+    <div class="background-glow"></div>
+
+    <div id="stars" class="stars"></div>
+
+    <canvas id="effects-canvas"></canvas>
+    <canvas id="snow-canvas"></canvas>
+
+    <!-- INTRODUCTION -->
+
+    <section id="intro-screen" class="intro-screen">
+
+        <div class="intro-content">
+
+            <div class="intro-ornament">✦ ❄ ✦</div>
+
+            <p class="eyebrow">A SPECIAL CHRISTMAS EXPERIENCE</p>
+
+            <h1>
+                The Magic of
+                <span>Christmas</span>
+            </h1>
+
+            <p class="intro-description">
+                A little winter magic, a little Christmas wonder,
+                and a beautiful moment to celebrate the season.
+            </p>
+
+            <button id="start-button" class="start-button">
+                <span>Experience the Magic</span>
+                <span class="button-arrow">→</span>
+            </button>
+
+            <div class="intro-footer">
+                CHRISTMAS · 2026
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ANIMATION STAGE -->
+
+    <main id="animation-stage" class="animation-stage">
+
+        <!-- SCENE 1: CHRISTMAS NIGHT -->
+
+        <section class="scene night-scene" data-scene="0">
+
+            <div class="moon"></div>
+
+            <div class="night-stars"></div>
+
+            <div class="night-mountain mountain-back"></div>
+            <div class="night-mountain mountain-middle"></div>
+            <div class="night-mountain mountain-front"></div>
+
+            <div class="scene-content night-content">
+
+                <p class="scene-label">A magical winter night</p>
+
+                <h2 class="scene-heading">
+                    A Season of Wonder
+                </h2>
+
+                <p class="scene-subtitle">
+                    The world is dressed in Christmas magic.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 2: GOLDEN LIGHT -->
+
+        <section class="scene light-scene" data-scene="1">
+
+            <div class="light-trail"></div>
+            <div class="light-orb"></div>
+
+            <div class="scene-content">
+
+                <p class="scene-label">Something magical is coming</p>
+
+                <h2 class="scene-heading">
+                    Follow the Light
+                </h2>
+
+                <p class="scene-subtitle">
+                    Let the magic of Christmas find its way.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 3: CHRISTMAS TREE -->
+
+        <section class="scene tree-scene" data-scene="2">
+
+            <div class="scene-content tree-content">
+
+                <p class="scene-label">The heart of Christmas</p>
+
+                <h2 class="scene-heading">
+                    A Little Christmas Wonder
+                </h2>
+
+            </div>
+
+            <div class="tree-wrapper">
+
+                <div class="tree-star">★</div>
+
+                <div class="tree">
+
+                    <div class="tree-layer tree-layer-one"></div>
+                    <div class="tree-layer tree-layer-two"></div>
+                    <div class="tree-layer tree-layer-three"></div>
+
+                    <div class="tree-lights">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="tree-trunk"></div>
+
+                </div>
+
+                <div class="tree-presents">
+                    <div class="present present-red"></div>
+                    <div class="present present-gold"></div>
+                    <div class="present present-green"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 4: CHRISTMAS VILLAGE -->
+
+        <section class="scene village-scene" data-scene="3">
+
+            <div class="village-sky"></div>
+
+            <div class="village-moon"></div>
+
+            <div class="village-hills"></div>
+
+            <div class="village-houses">
+
+                <div class="house house-one">
+                    <div class="roof"></div>
+                    <div class="window window-one"></div>
+                    <div class="window window-two"></div>
+                    <div class="door"></div>
+                </div>
+
+                <div class="house house-two">
+                    <div class="roof"></div>
+                    <div class="window window-one"></div>
+                    <div class="window window-two"></div>
+                    <div class="door"></div>
+                </div>
+
+                <div class="house house-three">
+                    <div class="roof"></div>
+                    <div class="window window-one"></div>
+                    <div class="window window-two"></div>
+                    <div class="door"></div>
+                </div>
+
+                <div class="house house-four">
+                    <div class="roof"></div>
+                    <div class="window window-one"></div>
+                    <div class="window window-two"></div>
+                    <div class="door"></div>
+                </div>
+
+            </div>
+
+            <div class="village-trees">
+                <div class="pine-tree pine-one"></div>
+                <div class="pine-tree pine-two"></div>
+                <div class="pine-tree pine-three"></div>
+            </div>
+
+            <div class="sleigh">
+                <span class="sleigh-symbol">🛷</span>
+                <span class="santa-symbol">🎅</span>
+            </div>
+
+            <div class="scene-content village-content">
+
+                <p class="scene-label">Somewhere in a winter wonderland</p>
+
+                <h2 class="scene-heading">
+                    Christmas Is in the Air
+                </h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 5: FIREWORKS -->
+
+        <section class="scene fireworks-scene" data-scene="4">
+
+            <div class="scene-content fireworks-content">
+
+                <p class="scene-label">A moment worth celebrating</p>
+
+                <h2 class="fireworks-title">
+                    Let the Celebration Begin
+                </h2>
+
+                <p class="scene-subtitle">
+                    May this season bring joy, hope and happiness.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 6: FINAL GREETING -->
+
+        <section class="scene finale-scene" data-scene="5">
+
+            <div class="finale-decoration finale-decoration-one">✦</div>
+            <div class="finale-decoration finale-decoration-two">✧</div>
+            <div class="finale-decoration finale-decoration-three">❄</div>
+
+            <div class="finale-content">
+
+                <p class="finale-top">
+                    WISHING YOU A BEAUTIFUL SEASON
+                </p>
+
+                <h2 class="finale-title">
+                    Merry Christmas
+                </h2>
+
+                <p class="finale-year">2026</p>
+
+                <div class="finale-divider"></div>
+
+                <p class="finale-message">
+                    May your Christmas be filled with love,
+                    laughter, peace and unforgettable moments.
+
+                    May the coming year bring new opportunities,
+                    beautiful beginnings and countless blessings.
+                </p>
+
+                <p class="finale-signature">
+                    With warmth and joy
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ANIMATION CONTROLS -->
+
+    <div id="animation-controls" class="animation-controls">
+
+        <div class="progress-container">
+
+            <span id="elapsed-time" class="progress-time">00:00</span>
+
+            <div class="progress-track">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+
+            <span class="progress-time">00:30</span>
+
+        </div>
+
+        <div class="control-buttons">
+
+            <button
+                id="sound-button"
+                class="control-button"
+                aria-label="Enable sound"
+                title="Enable sound">
+
+                <span class="sound-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 9v6h4l5 4V5L7 9H3z"></path>
+                        <path d="m16 9 5 6m0-6-5 6"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round">
+                        </path>
+                    </svg>
+                </span>
+
+            </button>
+
+            <button
+                id="replay-button"
+                class="control-button"
+                aria-label="Replay animation"
+                title="Replay">
+
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 5V2L8 6l4 4V7a5 5 0 1 1-4.9 6H5.08A7 7 0 1 0 12 5z"></path>
+                </svg>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
